@@ -1,0 +1,1 @@
+This project is a way to document my way through implementing a neural network and hopefully an app that can make a fairly confident decision if a video or photo has been manipulated to induce people or support fake news
